@@ -14,5 +14,13 @@
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20250327.0",
 		"wrangler": "^4.4.0"
+	},
+	"pnpm": {
+		"onlyBuiltDependencies": [
+			"@biomejs/biome",
+			"esbuild",
+			"sharp",
+			"workerd"
+		]
 	}
 }

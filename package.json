@@ -1,0 +1,18 @@
+{
+	"name": "sentry-mcp",
+	"scripts": {
+		"dev": "wrangler dev",
+		"deploy": "wrangler deploy --minify",
+		"format": "biome format --write ./src"
+	},
+	"dependencies": {
+		"@biomejs/biome": "^1.9.4",
+		"@sentry/cloudflare": "^9.10.1",
+		"hono": "^4.7.5",
+		"valibot": "^1.0.0"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "^4.20250327.0",
+		"wrangler": "^4.4.0"
+	}
+}

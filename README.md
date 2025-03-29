@@ -1,8 +1,10 @@
 ```
-bun install
-bun dev
+pnpm install
+pnpm dev
 ```
 
+probably dont do this but
+
 ```
-bun deploy
+pnpm run deploy
 ```

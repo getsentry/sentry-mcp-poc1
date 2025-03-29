@@ -5,13 +5,6 @@ import * as v from "valibot"; // 1.31 kB
 import { env } from "hono/adapter";
 import { withSentry } from "@sentry/cloudflare";
 
-// Add global type declarations
-declare global {
-	interface Crypto {
-		randomUUID(): string;
-	}
-}
-
 interface Env extends Record<string, unknown> {
 	SENTRY_CLIENT_ID: string;
 	SENTRY_CLIENT_SECRET: string;

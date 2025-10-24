@@ -10,7 +10,7 @@
 	"dependencies": {
 		"@biomejs/biome": "^1.9.4",
 		"@sentry/cloudflare": "^9.10.1",
-		"hono": "^4.7.5",
+		"hono": "^4.10.3",
 		"json-rpc-2.0": "^1.7.0",
 		"valibot": "^1.0.0"
 	},

@@ -12,7 +12,7 @@
 		"@sentry/cloudflare": "^9.10.1",
 		"hono": "^4.7.5",
 		"json-rpc-2.0": "^1.7.0",
-		"valibot": "^1.0.0"
+		"valibot": "^1.2.0"
 	},
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20250327.0",
